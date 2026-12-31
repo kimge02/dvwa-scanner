@@ -109,3 +109,11 @@ python3 report_generator.py
   남는지)가 취약점 종류마다 다르다는 걸 데이터로 확인했다.
 - 블랙리스트 기반 필터링의 근본적 한계(XSS, Command Injection에서 공통적으로
   관찰)를 실증적으로 보여줄 수 있었다.
+
+<!-- docs:getting-started:81f60a85 -->
+## Getting Started
+
+dvwa-scanner can be built from a clean checkout; the steps below cover the common cases.
+
+- Make sure the required tooling is available on your PATH.
+<!-- /docs:getting-started:81f60a85 -->
